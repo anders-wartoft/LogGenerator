@@ -21,6 +21,11 @@ When running the last command, press Ctrl-C to see the gaps in the received data
 
 ## Latest Release Notes
 
+### 1.1-12
+
+- Updated Kafka clients from 3.9.2 to 4.2.2, addressing Dependabot alerts for CVE-2026-111108 and CVE-2026-111115.
+- Added a Docker-based Kafka producer and consumer integration test. Run `tests/run-testcases.sh` to run the Maven tests followed by the Docker tests; use `--pause` to retain the Kafka container for debugging.
+
 ### 1.1-11
 
 Changed the RELP unit tests to use OS-assigned ports instead of hard-coded ports.
